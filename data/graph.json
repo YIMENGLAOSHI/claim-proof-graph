@@ -1,0 +1,359 @@
+{
+  "schema": "claim-proof-graph/0.1",
+  "nodes": [
+    {
+      "id": "CLAIM-001",
+      "kind": "claim",
+      "title": "谱指纹可唯一标识连接图",
+      "source": "flow-topological-storage C-1",
+      "status": "REFUTED"
+    },
+    {
+      "id": "CLAIM-002",
+      "kind": "claim",
+      "title": "2比特抗单顶点丢失(<=14%)",
+      "source": "flow-topological-storage C-9c",
+      "status": "PROVED"
+    },
+    {
+      "id": "CLAIM-003",
+      "kind": "claim",
+      "title": "1比特抗丢失(<=33%)",
+      "source": "flow-topological-storage C-9c",
+      "status": "PROVED"
+    },
+    {
+      "id": "CLAIM-004",
+      "kind": "claim",
+      "title": "检索级删点找回原图",
+      "source": "flow-topological-storage C-9b",
+      "status": "REFUTED"
+    },
+    {
+      "id": "CLAIM-005",
+      "kind": "claim",
+      "title": "1比特抗抽取96.79%",
+      "source": "flow-topological-storage C-1b",
+      "status": "REFUTED"
+    },
+    {
+      "id": "CLAIM-006",
+      "kind": "claim",
+      "title": "占位公理中20-30条可清偿",
+      "source": "research-os C-002",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "CLAIM-007",
+      "kind": "claim",
+      "title": "主张-证明绑定覆盖率>80%",
+      "source": "research-os C-003",
+      "status": "CLAIM"
+    },
+    {
+      "id": "CLAIM-008",
+      "kind": "claim",
+      "title": "陈-西蒙斯拓扑因子137",
+      "source": "TOE papers/评论回复",
+      "status": "CLAIM"
+    },
+    {
+      "id": "CLAIM-009",
+      "kind": "claim",
+      "title": "真实证明率与99.5%无任何关系",
+      "source": "TOE DEV_DIR §1",
+      "status": "PROVED"
+    },
+    {
+      "id": "CLAIM-010",
+      "kind": "claim",
+      "title": "批量平凡定理平均200条/文件",
+      "source": "TOE DEV_DIR §1",
+      "status": "PROVED"
+    },
+    {
+      "id": "CLAIM-011",
+      "kind": "claim",
+      "title": "eVTOL2030成本<直升机1/10",
+      "source": "evtol-cost-audit J3",
+      "status": "REFUTED"
+    },
+    {
+      "id": "CLAIM-012",
+      "kind": "claim",
+      "title": "PEM 3-4倍CAPEX时LCOH持平",
+      "source": "hydrogen-lcoh J1",
+      "status": "REFUTED"
+    },
+    {
+      "id": "CLAIM-013",
+      "kind": "claim",
+      "title": "万星计划3.8万颗",
+      "source": "leo-constellation-audit",
+      "status": "PROVED"
+    },
+    {
+      "id": "CLAIM-014",
+      "kind": "claim",
+      "title": "可用于洞穴测绘",
+      "source": "hopto-audit J2",
+      "status": "REFUTED"
+    },
+    {
+      "id": "CLAIM-015",
+      "kind": "claim",
+      "title": "同轴馈电经绳传RF",
+      "source": "cavewire J2",
+      "status": "REFUTED"
+    },
+    {
+      "id": "PROOF-001",
+      "kind": "proof",
+      "title": "C-9c Fiedler平衡码本实验",
+      "source": "flow-topological-storage experiments/C9",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-002",
+      "kind": "proof",
+      "title": "C-9b WL哈希检索实验",
+      "source": "flow-topological-storage experiments/C9",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-003",
+      "kind": "proof",
+      "title": "C-7 平衡码本复核",
+      "source": "flow-topological-storage experiments/C4",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-004",
+      "kind": "proof",
+      "title": "C-002 样本扫描15条可清偿",
+      "source": "axiom-debt-dashboard docs/RESULTS",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-005",
+      "kind": "proof",
+      "title": "DEV_DIR §1 口径废止声明",
+      "source": "TOE DEVELOPMENT_DIRECTIONS.md",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-006",
+      "kind": "proof",
+      "title": "批量模块实录统计",
+      "source": "TOE DEVELOPMENT_DIRECTIONS.md §1",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-007",
+      "kind": "proof",
+      "title": "evtol J3复算192vs600",
+      "source": "evtol-cost-audit tools/evtol_cost.py",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-008",
+      "kind": "proof",
+      "title": "hydrogen J1交叉点扫描",
+      "source": "hydrogen-lcoh tools/electrolyzer_lcoh.py",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-009",
+      "kind": "proof",
+      "title": "leo对账器38k",
+      "source": "leo-constellation-audit tools/constellation_audit.py",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-010",
+      "kind": "proof",
+      "title": "hopto场景外推审计",
+      "source": "hopto-audit tools/hopto_claims_audit.py",
+      "status": "PROVED"
+    },
+    {
+      "id": "PROOF-011",
+      "kind": "proof",
+      "title": "cavewire UHF路径损耗",
+      "source": "cavewire tools (J2)",
+      "status": "PROVED"
+    },
+    {
+      "id": "AXIOM-001",
+      "kind": "axiom",
+      "title": "chern_simons_level占位",
+      "source": "TOE framework",
+      "status": "UNKNOWN"
+    }
+  ],
+  "edges": [
+    {
+      "src": "PROOF-001",
+      "dst": "CLAIM-002",
+      "rel": "SUPPORTS",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-002",
+      "dst": "PROOF-001",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-001",
+      "dst": "CLAIM-003",
+      "rel": "SUPPORTS",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-003",
+      "dst": "PROOF-001",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-002",
+      "dst": "CLAIM-004",
+      "rel": "REFUTES",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-004",
+      "dst": "PROOF-002",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-003",
+      "dst": "CLAIM-005",
+      "rel": "REFUTES",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-005",
+      "dst": "PROOF-003",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-004",
+      "dst": "CLAIM-006",
+      "rel": "SUPPORTS",
+      "strength": "soft"
+    },
+    {
+      "src": "CLAIM-006",
+      "dst": "PROOF-004",
+      "rel": "DERIVES_FROM",
+      "strength": "soft"
+    },
+    {
+      "src": "PROOF-005",
+      "dst": "CLAIM-009",
+      "rel": "SUPPORTS",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-009",
+      "dst": "PROOF-005",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-006",
+      "dst": "CLAIM-010",
+      "rel": "SUPPORTS",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-010",
+      "dst": "PROOF-006",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-007",
+      "dst": "CLAIM-011",
+      "rel": "REFUTES",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-011",
+      "dst": "PROOF-007",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-008",
+      "dst": "CLAIM-012",
+      "rel": "REFUTES",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-012",
+      "dst": "PROOF-008",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-009",
+      "dst": "CLAIM-013",
+      "rel": "SUPPORTS",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-013",
+      "dst": "PROOF-009",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-010",
+      "dst": "CLAIM-014",
+      "rel": "REFUTES",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-014",
+      "dst": "PROOF-010",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "PROOF-011",
+      "dst": "CLAIM-015",
+      "rel": "REFUTES",
+      "strength": "hard"
+    },
+    {
+      "src": "CLAIM-015",
+      "dst": "PROOF-011",
+      "rel": "DERIVES_FROM",
+      "strength": "hard"
+    },
+    {
+      "src": "AXIOM-001",
+      "dst": "CLAIM-008",
+      "rel": "DEPENDS_ON",
+      "strength": "conjecture"
+    },
+    {
+      "src": "CLAIM-001",
+      "dst": "PROOF-002",
+      "rel": "DERIVES_FROM",
+      "strength": "soft"
+    }
+  ],
+  "stats": {
+    "nodes": 27,
+    "edges": 26,
+    "claims": 15,
+    "proofs": 11,
+    "dangling_edges": 0
+  }
+}

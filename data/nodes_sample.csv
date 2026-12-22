@@ -1,0 +1,28 @@
+﻿id,kind,title,source,status
+CLAIM-001,claim,谱指纹可唯一标识连接图,flow-topological-storage C-1,REFUTED
+CLAIM-002,claim,2比特抗单顶点丢失(<=14%),flow-topological-storage C-9c,PROVED
+CLAIM-003,claim,1比特抗丢失(<=33%),flow-topological-storage C-9c,PROVED
+CLAIM-004,claim,检索级删点找回原图,flow-topological-storage C-9b,REFUTED
+CLAIM-005,claim,1比特抗抽取96.79%,flow-topological-storage C-1b,REFUTED
+CLAIM-006,claim,占位公理中20-30条可清偿,research-os C-002,PARTIAL
+CLAIM-007,claim,主张-证明绑定覆盖率>80%,research-os C-003,CLAIM
+CLAIM-008,claim,陈-西蒙斯拓扑因子137,TOE papers/评论回复,CLAIM
+CLAIM-009,claim,真实证明率与99.5%无任何关系,TOE DEV_DIR §1,PROVED
+CLAIM-010,claim,批量平凡定理平均200条/文件,TOE DEV_DIR §1,PROVED
+CLAIM-011,claim,eVTOL2030成本<直升机1/10,evtol-cost-audit J3,REFUTED
+CLAIM-012,claim,PEM 3-4倍CAPEX时LCOH持平,hydrogen-lcoh J1,REFUTED
+CLAIM-013,claim,万星计划3.8万颗,leo-constellation-audit,PROVED
+CLAIM-014,claim,可用于洞穴测绘,hopto-audit J2,REFUTED
+CLAIM-015,claim,同轴馈电经绳传RF,cavewire J2,REFUTED
+PROOF-001,proof,C-9c Fiedler平衡码本实验,flow-topological-storage experiments/C9,PROVED
+PROOF-002,proof,C-9b WL哈希检索实验,flow-topological-storage experiments/C9,PROVED
+PROOF-003,proof,C-7 平衡码本复核,flow-topological-storage experiments/C4,PROVED
+PROOF-004,proof,C-002 样本扫描15条可清偿,axiom-debt-dashboard docs/RESULTS,PROVED
+PROOF-005,proof,DEV_DIR §1 口径废止声明,TOE DEVELOPMENT_DIRECTIONS.md,PROVED
+PROOF-006,proof,批量模块实录统计,TOE DEVELOPMENT_DIRECTIONS.md §1,PROVED
+PROOF-007,proof,evtol J3复算192vs600,evtol-cost-audit tools/evtol_cost.py,PROVED
+PROOF-008,proof,hydrogen J1交叉点扫描,hydrogen-lcoh tools/electrolyzer_lcoh.py,PROVED
+PROOF-009,proof,leo对账器38k,leo-constellation-audit tools/constellation_audit.py,PROVED
+PROOF-010,proof,hopto场景外推审计,hopto-audit tools/hopto_claims_audit.py,PROVED
+PROOF-011,proof,cavewire UHF路径损耗,cavewire tools (J2),PROVED
+AXIOM-001,axiom,chern_simons_level占位,TOE framework,UNKNOWN
