@@ -1,5 +1,7 @@
 # claim-proof-graph — 主张—证明双向可追图谱（research-os S9 · 编号 20）
 
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 > 来源猜想：**C-003 主张—证明双向可追图谱**（research-os 登记册）·
 > 上游：TOE-SYLVA `DEVELOPMENT_DIRECTIONS.md` 候选 2「papers↔Lean 血缘图谱」与方向五「命题—意图对齐」
 > 状态：`RUNNING`（零硬件）· 2026-12-23
